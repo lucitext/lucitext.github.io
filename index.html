@@ -4,12 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lucitext · Language technologies for human languages</title>
-<meta name="description" content="Lucitext is a research and development studio in Istanbul for natural language processing (NLP), large language models (LLMs), speech technology and computational linguistics, across many languages.">
+<meta name="description" content="Lucitext is a research and development studio in Istanbul for NLP, large language models, speech technology and computational linguistics. Services: LLM and RAG audits for Turkish, and a secure LLM gateway that masks Turkish personal data.">
 <meta property="og:title" content="Lucitext">
-<meta property="og:description" content="Language technologies for human languages">
+<meta property="og:description" content="Lucitext is a research and development studio in Istanbul for NLP, large language models, speech technology and computational linguistics. Services: LLM and RAG audits for Turkish, and a secure LLM gateway that masks Turkish personal data.">
 <meta property="og:image" content="https://lucitext.io/assets/og-image.png">
 <meta property="og:url" content="https://lucitext.io/">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://lucitext.io/">
+<link rel="alternate" hreflang="en" href="https://lucitext.io/">
+<link rel="alternate" hreflang="tr" href="https://lucitext.io/tr/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -27,9 +30,9 @@
 </defs></svg>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Lucitext, back to top"><svg viewBox="0 0 932 344" role="img" aria-label="Lucitext"><use href="#wordmark"/></svg></a>
+    <a class="brand" href="#top" aria-label="Lucitext, back to home"><svg viewBox="0 0 932 344" role="img" aria-label="Lucitext"><use href="#wordmark"/></svg></a>
     <nav class="nav" aria-label="Main">
-      <a href="#what">What we do</a><a href="#research">Research</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact</a>
+      <a href="#services">Services</a><a href="#what">What we do</a><a href="#research">Research</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact</a><a class="lang" href="tr/index.html" hreflang="tr" lang="tr" aria-label="Türkçe">TR</a>
     </nav>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu"><svg class="menu-bud" viewBox="-0.8 -1.2 1.9 1.9" aria-hidden="true"><use href="#budg"/></svg><svg class="menu-x" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5 L15 15 M15 5 L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg><span class="menu-label">Menu</span></button>
   </div>
@@ -37,22 +40,18 @@
 <div class="mobile-menu" id="mobile-menu" aria-label="Menu">
   <nav aria-label="Mobile">
     <ul>
-      <li><a href="#what">What we do</a></li>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#services">Services</a></li><li><a href="#what">What we do</a></li><li><a href="#research">Research</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li><li><a class="lang" href="tr/index.html" hreflang="tr" lang="tr">Türkçe</a></li>
     </ul>
   </nav>
   <p class="mobile-mail">info@lucitext.io</p>
 </div>
-
 <main id="top">
   <section class="hero">
     <div class="wrap">
       <div class="hero-text">
         <h1>Language technologies for human languages</h1>
         <p class="lede">Lucitext is a small research and development studio. We build natural language processing, speech and large language model systems with care for the languages and the people they serve, especially less-resourced languages.</p>
-        <div class="btns"><a class="btn btn-primary" href="#contact"><span class="leafi" aria-hidden="true"></span>Work with us</a></div>
+        <div class="btns"><a class="btn btn-primary" href="#services"><span class="leafi" aria-hidden="true"></span>See our services</a><a class="btn btn-ghost" href="#contact">Work with us</a></div>
       </div>
       <svg class="sprig" viewBox="0 0 300 380" aria-hidden="true">
   <circle cx="152" cy="206" r="140" class="halo"/>
@@ -62,47 +61,63 @@
 </svg>
     </div>
   </section>
-
-  <section class="section" id="what">
-    <div class="wrap">
-      <div class="section-head"><svg class="bud-mark" viewBox="-0.8 -1.2 1.9 1.9" aria-hidden="true"><use href="#budg"/></svg><h2>What we do</h2><p>Each project starts from the language and the people behind the data. Then we choose the simplest method that holds up in real use, and we say so when a smaller tool would serve you better.</p></div>
-      <div class="cards proof">
-        <article class="card"><h3>Natural language processing</h3><p>Text analytics, classification, sentiment and emotion analysis, information extraction, search and summarisation, in English, Turkish, French and languages with far fewer resources.</p><p class="delivered"><b>Delivered:</b> a suite of more than thirty text tasks, from intent detection to emotion recognition; extraction for a task platform, maintained over four years; multilingual libraries written from scratch where nothing existed.</p></article>
-        <article class="card"><h3>Speech and emotion</h3><p>Recognising emotion in speech, preparing and annotating speech data, and adapting multilingual speech models to build voices for languages that have few.</p><p class="delivered"><b>Delivered:</b> an emotion-aware Turkish speech model, from collecting and labelling the data to production.</p></article>
-        <article class="card"><h3>LLM systems</h3><p>Retrieval-based assistants, structured extraction from documents, training and evaluation data, and honest testing of how well a model serves its users, including in low-resource languages.</p><p class="delivered"><b>Delivered:</b> assistants on local models that answer from an organisation's own documents, with no data leaving its servers.</p></article>
-        <article class="card"><h3>Applied machine learning</h3><p>Recommendation, ranking and forecasting, from automated model selection to monitoring and retraining in production.</p><p class="delivered"><b>Delivered:</b> a multi-tenant ranking and prioritisation service for a software product that monitors and retrains itself automatically.</p></article>
-      </div>
+<section class="section" id="services">
+<div class="wrap">
+<div class="section-head"><svg class="bud-mark" viewBox="-0.8 -1.2 1.9 1.9" aria-hidden="true"><use href="#budg"/></svg><h2>Services</h2><p>Two focused offers for organisations that use large language models in Turkish: one checks what your assistant does, the other keeps personal data from leaving your walls.</p></div>
+<div class="offers">
+  <article class="offer">
+    <p class="kicker">Service · from one week</p>
+    <h3>LLM and RAG audit for Turkish</h3>
+    <p>We test your Turkish assistant or document chatbot and give you a written report on three questions: is it right, is it costly, and does it leak personal data?</p>
+    <ul><li>Accuracy, hallucination and faithfulness to sources</li><li>Search quality on Turkish text: suffixes, İ/ı, spelling variants</li><li>Token cost, model choice and latency</li><li>Personal data in prompts and logs, and cross-border transfer</li></ul>
+    <p class="links"><a href="llm-rag-audit.html">How the audit works</a></p>
+  </article>
+  <article class="offer">
+    <p class="kicker">Product · pilot programme</p>
+    <h3>Secure LLM gateway</h3>
+    <p>A layer installed on your own servers. It masks Turkish personal data before a prompt reaches ChatGPT, Claude, Gemini or a local model, and restores it in the answer, with the right Turkish suffixes.</p>
+    <ul><li>Turkish ID, tax ID, IBAN, card, phone, names and addresses</li><li>Works with any app that speaks the OpenAI API</li><li>Optional local model, so sensitive work never leaves</li><li>No per-person record of what employees write</li></ul>
+    <p class="links"><a href="secure-llm-gateway.html">How the gateway works</a></p>
+  </article>
+</div>
+</div>
+</section>
+<section class="section" id="what">
+<div class="wrap">
+<div class="section-head"><svg class="bud-mark" viewBox="-0.8 -1.2 1.9 1.9" aria-hidden="true"><use href="#budg"/></svg><h2>What we do</h2><p>Each project starts from the language and the people behind the data. Then we choose the simplest method that holds up in real use, and we say so when a smaller tool would serve you better.</p></div>
+<div class="cards proof">
+  <article class="card"><h3>Natural language processing</h3><p>Text analytics, classification, sentiment and emotion analysis, information extraction, search and summarisation, in English, Turkish, French and languages with far fewer resources.</p><p class="delivered"><b>Delivered:</b> a suite of more than thirty text tasks, from intent detection to emotion recognition; extraction for a task platform, maintained over four years; multilingual libraries written from scratch where nothing existed.</p></article>
+  <article class="card"><h3>Speech and emotion</h3><p>Recognising emotion in speech, preparing and annotating speech data, and adapting multilingual speech models to build voices for languages that have few.</p><p class="delivered"><b>Delivered:</b> an emotion-aware Turkish speech model, from collecting and labelling the data to production.</p></article>
+  <article class="card"><h3>LLM systems</h3><p>Retrieval-based assistants, structured extraction from documents, training and evaluation data, and honest testing of how well a model serves its users, including in low-resource languages.</p><p class="delivered"><b>Delivered:</b> assistants on local models that answer from an organisation's own documents, with no data leaving its servers.</p></article>
+  <article class="card"><h3>Applied machine learning</h3><p>Recommendation, ranking and forecasting, from automated model selection to monitoring and retraining in production.</p><p class="delivered"><b>Delivered:</b> a multi-tenant ranking and prioritisation service for a software product that monitors and retrains itself automatically.</p></article>
+</div>
+</div>
+</section>
+<section class="section soft" id="research">
+<div class="wrap">
+<div class="section-head"><svg class="bud-mark" viewBox="-0.8 -1.2 1.9 1.9" aria-hidden="true"><use href="#budg"/></svg><h2>Research</h2><p>Alongside client work, we do research in computational linguistics, asking what today's language technology misses, and for whom.</p></div>
+<div class="cards three">
+  <article class="card"><h3>Low-resource and endangered languages</h3><p>How general-purpose models treat languages with little data, and what thoughtful adaptation can change.</p></article>
+  <article class="card"><h3>Speech technologies</h3><p>Recognition and synthesis for languages with little recorded speech, and the patient data work that makes them possible.</p></article>
+  <article class="card"><h3>Emotion in language and voice</h3><p>How feeling shows up in what we say and how we say it, across languages.</p></article>
+</div>
+</div>
+</section>
+<section class="section" id="about">
+  <div class="wrap about">
+    <div class="section-head"><svg class="bud-mark" viewBox="-0.8 -1.2 1.9 1.9" aria-hidden="true"><use href="#budg"/></svg><h2>About</h2></div>
+    <div class="about-text">
+      <p>Lucitext is an independent research and development studio in Istanbul, founded by <a href="https://dicleozturk.github.io">Dicle&nbsp;Öztürk</a> in 2020. We work remotely with teams in Europe and beyond, on projects that need both research depth and working software.</p>
+      <p>Our working languages are English, French and Turkish, and we have built language technology for many more, Arabic among them. Projects usually begin with a short, well-defined first phase, so both sides can see whether the fit is right.</p>
     </div>
-  </section>
-
-
-  <section class="section soft" id="research">
-    <div class="wrap">
-      <div class="section-head"><svg class="bud-mark" viewBox="-0.8 -1.2 1.9 1.9" aria-hidden="true"><use href="#budg"/></svg><h2>Research</h2><p>Alongside client work, we do research in computational linguistics, asking what today's language technology misses, and for whom.</p></div>
-      <div class="cards three">
-        <article class="card"><h3>Low-resource and endangered languages</h3><p>How general-purpose models treat languages with little data, and what thoughtful adaptation can change.</p></article>
-        <article class="card"><h3>Speech technologies</h3><p>Recognition and synthesis for languages with little recorded speech, and the patient data work that makes them possible.</p></article>
-        <article class="card"><h3>Emotion in language and voice</h3><p>How feeling shows up in what we say and how we say it, across languages.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="about">
-    <div class="wrap about">
-      <div class="section-head"><svg class="bud-mark" viewBox="-0.8 -1.2 1.9 1.9" aria-hidden="true"><use href="#budg"/></svg><h2>About</h2></div>
-      <div class="about-text">
-        <p>Lucitext is an independent research and development studio in Istanbul, founded by <a href="https://dicleozturk.github.io">Dicle&nbsp;Öztürk</a> in 2020. We work remotely with teams in Europe and beyond, on projects that need both research depth and working software.</p>
-        <p>Our working languages are English, French and Turkish, and we have built language technology for many more, Arabic among them. Projects usually begin with a short, well-defined first phase, so both sides can see whether the fit is right.</p>
-      </div>
-    </div>
-  </section>
+  </div>
+</section>
 </main>
-
 <section class="contact" id="contact">
   <div class="wrap">
     <div class="contact-text">
     <h2>Let's work together.</h2>
-    <p>For consulting, research collaborations and projects, small or large, you can contact us. A few lines about your language, your data and what you hope to do are a good start. We are happy to begin with a short call.</p>
+    <p>For consulting, audits, pilots and research collaborations, small or large, you can contact us. A few lines about your language, your data and what you hope to do are a good start. We are happy to begin with a short call.</p>
     <a class="mail" href="mailto:info@lucitext.io">info@lucitext.io</a>
     <p class="place">Istanbul, Turkey</p>
     </div>
