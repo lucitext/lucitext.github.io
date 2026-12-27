@@ -52,7 +52,7 @@
       <p class="kicker">Service</p>
       <h1>Is your Turkish AI assistant right, affordable and safe with personal data?</h1>
       <p class="lede">We test your Turkish assistant or RAG system (a chatbot that answers from your documents) in a fixed-scope audit, and deliver the findings and prioritised fixes in a written report.</p>
-      <div class="btns"><a class="btn btn-primary" href="#contact"><span class="leafi" aria-hidden="true"></span>Book a 30-minute call</a><a class="btn btn-ghost" href="#packages">Packages</a></div>
+      <div class="btns"><a class="btn btn-primary" href="#contact"><span class="leafi" aria-hidden="true"></span>Ask for a 30-minute call</a><a class="btn btn-ghost" href="#packages">Packages</a></div>
     </div>
   </section>
 <section class="section" id="why">
@@ -70,9 +70,28 @@
 <div class="section-head"><svg class="bud-mark" viewBox="-0.8 -1.2 1.9 1.9" aria-hidden="true"><use href="#budg"/></svg><h2>How the audit works</h2></div><ol class="steps"><li><h3>Kick-off</h3><p>What the assistant does, who uses it, which documents and model it relies on, and where the data goes. We sign a confidentiality agreement.</p></li><li><h3>Turkish test set</h3><p>Questions from your documents; hard cases with suffixes, İ/ı, abbreviations and typos; out-of-scope questions; attempts to make it leak personal data.</p></li><li><h3>Measurement and expert review</h3><p>Accuracy, faithfulness, retrieval quality, latency and cost are measured automatically, and a sample is checked by hand where automatic metrics fail.</p></li><li><h3>Report and presentation</h3><p>Findings, example errors, a cost table and prioritised recommendations. The test set and scripts stay with you, so you can rerun them after changes.</p></li></ol>
 </div>
 </section>
-<section class="section" id="packages">
+<section class="section" id="findings">
+<div class="wrap">
+<div class="section-head"><svg class="bud-mark" viewBox="-0.8 -1.2 1.9 1.9" aria-hidden="true"><use href="#budg"/></svg><h2>What we typically find</h2><p>The examples below are illustrative, not client data.</p></div>
+<div class="cards">
+  <article class="card"><h3>Suffix and letter problems</h3><p>Searching for “İzmir şubesi” finds the right document; typing “izmir’deki şube” does not. Case and suffixes change the search result.</p></article>
+  <article class="card"><h3>Answers not in the source</h3><p>A refund period stated with confidence that appears nowhere in the documents. Without measuring faithfulness, nobody notices.</p></article>
+  <article class="card"><h3>Unnecessary cost</h3><p>Sending whole documents to the model for every question. A better retrieval step can cut cost while raising quality.</p></article>
+  <article class="card"><h3>Personal data in logs</h3><p>Customers’ ID numbers and phone numbers kept for months in tracing logs and sent to a service abroad.</p></article>
+</div>
+</div>
+</section>
+<section class="section soft" id="packages">
 <div class="wrap">
 <div class="section-head"><svg class="bud-mark" viewBox="-0.8 -1.2 1.9 1.9" aria-hidden="true"><use href="#budg"/></svg><h2>Packages</h2><p>Scope is fixed in writing: number of assistants and questions, delivery date and revisions.</p></div><div class="packages"><article class="package"><p class="dur">1 week</p><h3>Quick check</h3><p>One assistant, 50 Turkish test questions, a quality and privacy summary and a one-hour presentation.</p></article><article class="package"><p class="dur">2–3 weeks</p><h3>Standard audit</h3><p>150–200 test questions, retrieval quality, cost analysis, personal data leak tests and a prioritised list of fixes.</p></article><article class="package"><p class="dur">4–6 weeks</p><h3>Full audit</h3><p>Several assistants or models compared, a custom test set, a local-model option and a management presentation.</p></article><article class="package"><p class="dur">Monthly</p><h3>Monitoring</h3><p>Your test set rerun when the model, documents or prompts change, with a short monthly report.</p></article></div><p class="note">Pricing depends on scope. The first pilot audits are discounted. Fixing what the audit finds can be a separate engagement.</p>
+</div>
+</section>
+<section class="section" id="who">
+<div class="wrap">
+<div class="section-head"><svg class="bud-mark" viewBox="-0.8 -1.2 1.9 1.9" aria-hidden="true"><use href="#budg"/></svg><h2>Who does the work</h2></div>
+<div class="prose">
+  <p><a href="https://dicleozturk.github.io">Dicle Öztürk</a> has more than ten years of experience in Turkish natural language processing, speech technology and large language models. She holds a master’s degree from Boğaziçi University and worked for seven years as a research assistant at Istanbul Bilgi University. Her research covers low-resource languages and the evaluation of language models.</p>
+</div>
 </div>
 </section>
 <section class="section soft" id="faq">

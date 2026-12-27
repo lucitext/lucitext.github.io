@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://lucitext.io/</loc><xhtml:link rel="alternate" hreflang="en" href="https://lucitext.io/"/><xhtml:link rel="alternate" hreflang="tr" href="https://lucitext.io/tr/"/></url>
+  <url><loc>https://lucitext.io/tr/</loc><xhtml:link rel="alternate" hreflang="en" href="https://lucitext.io/"/><xhtml:link rel="alternate" hreflang="tr" href="https://lucitext.io/tr/"/></url>
+  <url><loc>https://lucitext.io/llm-rag-audit.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://lucitext.io/llm-rag-audit.html"/><xhtml:link rel="alternate" hreflang="tr" href="https://lucitext.io/tr/llm-rag-denetimi.html"/></url>
+  <url><loc>https://lucitext.io/tr/llm-rag-denetimi.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://lucitext.io/llm-rag-audit.html"/><xhtml:link rel="alternate" hreflang="tr" href="https://lucitext.io/tr/llm-rag-denetimi.html"/></url>
+  <url><loc>https://lucitext.io/secure-llm-gateway.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://lucitext.io/secure-llm-gateway.html"/><xhtml:link rel="alternate" hreflang="tr" href="https://lucitext.io/tr/guvenli-llm-koprusu.html"/></url>
+  <url><loc>https://lucitext.io/tr/guvenli-llm-koprusu.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://lucitext.io/secure-llm-gateway.html"/><xhtml:link rel="alternate" hreflang="tr" href="https://lucitext.io/tr/guvenli-llm-koprusu.html"/></url>
+</urlset>

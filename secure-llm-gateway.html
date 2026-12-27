@@ -86,12 +86,23 @@
 </div>
 </div>
 </section>
-<section class="section soft" id="packages">
+<section class="section soft" id="features">
+<div class="wrap">
+<div class="section-head"><svg class="bud-mark" viewBox="-0.8 -1.2 1.9 1.9" aria-hidden="true"><use href="#budg"/></svg><h2>Core features</h2><p>The gateway is in its pilot phase; features are maturing with our first organisations.</p></div>
+<div class="cards">
+  <article class="card"><h3>Turkish personal data detection</h3><p>Turkish ID and tax numbers (with checksum), IBAN, card, phone, e-mail and licence plate; Turkish names and addresses. Accuracy for each data type is measured on a Turkish test set and shown to you.</p></article>
+  <article class="card"><h3>Reversible masking</h3><p>Masks are kept in a short-lived, encrypted table for the duration of a request and restored correctly in streamed answers too.</p></article>
+  <article class="card"><h3>Policy and routing</h3><p>Mask, block or allow by data type. Send sensitive requests to a local model and the rest to an API.</p></article>
+  <article class="card"><h3>On your servers</h3><p>Installed with Docker, no telemetry leaving your network. Optional local model, such as gpt-oss or Qwen.</p></article>
+</div>
+</div>
+</section>
+<section class="section" id="packages">
 <div class="wrap">
 <div class="section-head"><svg class="bud-mark" viewBox="-0.8 -1.2 1.9 1.9" aria-hidden="true"><use href="#budg"/></svg><h2>Pilot and licence</h2><p>The gateway is in its pilot phase; we are shaping it with our first organisations.</p></div><div class="packages three"><article class="package"><p class="dur">30 days</p><h3>Pilot</h3><p>On your servers, with one application, including a measurement report.</p></article><article class="package"><p class="dur">One-off</p><h3>Installation</h3><p>Installation, policy set-up, team training and an accuracy report.</p></article><article class="package"><p class="dur">Yearly</p><h3>Licence and support</h3><p>By number of applications or users; updates and support included.</p></article></div><p class="note">Pricing depends on scope. Software companies can also embed the gateway in their own product (OEM).</p>
 </div>
 </section>
-<section class="section" id="faq">
+<section class="section soft" id="faq">
 <div class="wrap">
 <div class="section-head"><svg class="bud-mark" viewBox="-0.8 -1.2 1.9 1.9" aria-hidden="true"><use href="#budg"/></svg><h2>Questions</h2></div><div class="faq"><details><summary>Does our text pass through you?</summary><p>No. The gateway runs on your servers; your text never reaches us.</p></details><details><summary>What if it misses something?</summary><p>No detection is perfect. That is why we measure accuracy for each data type and show it to you openly. The gateway reduces risk; it is not a guarantee on its own.</p></details><details><summary>Does it make us KVKK-compliant?</summary><p>It is a technical measure that reduces the personal data sent to models. It is not legal advice; we recommend assessing it with your lawyer.</p></details></div>
 </div>
